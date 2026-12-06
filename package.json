@@ -1,0 +1,8 @@
+{
+  "name": "beat-onion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Beat Onion beat marketplace with accounts, inbox and uploads. No dependencies.",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
